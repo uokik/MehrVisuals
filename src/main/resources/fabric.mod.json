@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mehrvisuals",
+  "version": "${version}",
+  "name": "MehrVisuals",
+  "description": "Unique client-side visual effects, HUDs, and a sleek ClickGUI for Minecraft 26.3.",
+  "authors": [
+    "uokik"
+  ],
+  "license": "MIT",
+  "icon": "assets/mehrvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mehrvisuals.MehrVisualsClient"
+    ]
+  },
+  "mixins": [
+    "mehrvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

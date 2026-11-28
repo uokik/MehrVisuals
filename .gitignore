@@ -1,0 +1,29 @@
+# Gradle & Fabric Loom
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft runtime & dev workspace
+run/
+logs/
+crash-reports/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

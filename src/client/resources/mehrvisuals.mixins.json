@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.mehrvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GuiGraphicsExtractorAccessor",
+    "GuiRendererMixin",
+    "ScreenshotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
