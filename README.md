@@ -1,7 +1,7 @@
 <div align="center">
   <img src="src/main/resources/assets/mehrvisuals/logo.svg" width="96" alt="MehrVisuals Logo">
   <h1>MehrVisuals</h1>
-  <p>A clean, modern client-side visual mod for <strong>Minecraft 26.3 (Fabric)</strong> with frosted Liquid Glass HUDs, an interactive Dynamic Island, and smooth 3D effects.</p>
+  <p>A client-side visual mod for <strong>Minecraft 26.3 (Fabric)</strong> with Liquid Glass HUDs, an interactive Dynamic Island, and 3D effects.</p>
 </div>
 
 ---
@@ -9,14 +9,14 @@
 ## Features
 
 ### Liquid Glass HUD & Mergeable Widgets
-- **Sleek Glass Design:** Translucent blurred glass panels and HUD pills with customizable tint, refraction, and animations.
-- **Snap & Merge HUDs:** Drag HUD elements close to each other in the ClickGUI editor and watch them snap together and fuse seamlessly into a single unified bar or card.
+- **Liquid Glass Panels:** Translucent blurred glass HUD widgets with customizable tint and smooth animations.
+- **Snap & Merge HUDs:** Drag HUD widgets close to each other in the editor to snap and merge them into a single combined card.
 - **Included HUDs:** `TargetHUD`, `ArmorHUD`, `PotionEffects`, `Compass`, `Biome`, `Coordinates`, and `Watermark`.
 
 ### Interactive Dynamic Island
-- **Now Playing Music Player:** Automatically displays your current track, album cover, animated visualizer, and progress bar - with clickable **Play / Pause / Skip / Seek** controls right from Minecraft (works on **Windows**, **Linux**, and **macOS** without any login or setup).
-- **Live Screenshot Previews:** Pops open with a preview thumbnail whenever you take a screenshot.
-- **Low Durability Warnings:** Alerts you before your armor or tools break when durability drops below your threshold.
+- **Now Playing Music Player:** Automatically displays your current track, album cover, visualizer, and progress bar - with clickable **Play / Pause / Skip / Seek** controls directly in Minecraft (works on **Windows**, **Linux**, and **macOS** with no login or setup).
+- **Screenshot Previews:** Shows a preview thumbnail whenever you take a screenshot.
+- **Low Durability Warnings:** Alerts you when your armor or tools drop below your durability threshold.
 
 ### World, Player & Combat Visuals
 - **Combat:** `TargetESP`, `HitBubbles`, `HitParticles`, `KillEffect` (Lightning, Nova, Soul Ascend).

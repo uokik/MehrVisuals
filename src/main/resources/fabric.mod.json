@@ -3,7 +3,7 @@
   "id": "mehrvisuals",
   "version": "${version}",
   "name": "MehrVisuals",
-  "description": "Unique client-side visual effects, HUDs, and a sleek ClickGUI for Minecraft 26.3.",
+  "description": "Client-side visual mod with Liquid Glass HUDs, an interactive Dynamic Island, and 3D effects for Minecraft 26.3.",
   "authors": [
     "uokik"
   ],
